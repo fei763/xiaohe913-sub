@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   server: 217.30.10.44
-  port: 9041
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 45.194.66.177
   port: 443
   udp: true
@@ -35,7 +21,19 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 84.75.64.244
+  port: 443
+  udp: true
+  type: vless
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  tls: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 144.31.171.20
   port: 443
   udp: true
@@ -48,34 +46,42 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 84.75.64.244
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 144.31.130.140
   port: 443
   udp: true
   type: vless
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-    short-id: 3931b14844ada3ca
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: pl3.nihaoschool.space
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: pl3.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  servername: ae1.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
   server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
   password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
   sni: static.24ip.me
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: 195.206.235.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,7 +94,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,6 +106,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
 rules:
 - MATCH,PROXIES
